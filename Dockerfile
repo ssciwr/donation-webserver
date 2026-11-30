@@ -23,5 +23,6 @@ COPY --from=build /app/node_modules /app/node_modules
 COPY --from=build /app/dist /app/dist
 COPY --from=build /app/package.json /app/package.json
 COPY --from=build /app/drizzle.config.ts /app/drizzle.config.ts
+COPY --from=build /app/start.sh /app/start.sh
 COPY --from=build /app/src/lib/server/schema.ts /app/src/lib/server/schema.ts
 CMD ["pnpm", "start"]
